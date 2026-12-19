@@ -24,7 +24,7 @@
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="meta">The “<bdi lang="ar">دزني</bdi>” (Dezni, customer) and “<bdi lang="ar">دزني - السائق</bdi>” (Dezni - Driver) apps · Effective date: 16 December 2026</p>
+  <p class="meta">The “<bdi lang="ar">دزني</bdi>” (Dezni, customer) and “<bdi lang="ar">دزني - السائق</bdi>” (Dezni - Driver) apps · Effective date: 19 December 2026</p>
   <p>The Arabic version of this policy is at <a href="../privacy.html" hreflang="ar">privacy.html</a>. Both versions say the same thing.</p>
 
   <nav class="toc" aria-labelledby="toc-title">
@@ -103,7 +103,7 @@
           </tr>
           <tr>
             <td data-label="Data">Order content</td>
-            <td data-label="What it is and where it comes from">The order text, item lines and their photos, additions after acceptance, the delivery address, its description and your note to the driver, the pricing choice, and the amounts.</td>
+            <td data-label="What it is and where it comes from">The order text, item lines with their quantities, units and photos, the shop if you name one (<span class="ui"><bdi lang="ar">«من محلٍّ معيّن؟»</bdi> (From a particular shop?)</span>), additions after acceptance, the delivery address, its description and your note to the driver, the pricing choice, and the amounts.</td>
             <td data-label="Why">To carry out the order.</td>
           </tr>
           <tr>
@@ -137,9 +137,9 @@
             <td data-label="Why">To verify the driver. A person on the Dezni team reviews them; there is no automated face recognition.</td>
           </tr>
           <tr>
-            <td data-label="Data">Voice input (customer app, Android)</td>
-            <td data-label="What it is and where it comes from">A button that opens your phone's own speech-recognition service. Your phone records your voice, not our app, and we receive only the text. Your phone's speech service processes your voice under its own terms. The app does not ask for microphone permission.</td>
-            <td data-label="Why">To write the order by voice.</td>
+            <td data-label="Data">Voice message (customer app, optional)</td>
+            <td data-label="What it is and where it comes from">A recording of your voice that you start and stop yourself, one minute at most, one message per order. It is uploaded to us and kept with your order. Do not say your number or address in it. The customer app asks for microphone permission on the first recording, after we explain why, and uses the microphone only while recording. If you decline, write the items instead. The temporary file on your phone is deleted after sending or cancelling. The driver app plays the message and does not record, and does not ask for microphone permission.</td>
+            <td data-label="Why">So the driver who accepted your order can hear what you need.</td>
           </tr>
         </tbody>
       </table>
@@ -181,9 +181,9 @@
     <h2>5. Who sees your data</h2>
     <h3>The other side of the order</h3>
     <ul>
-      <li>Nearby drivers see a summary of your order (up to 120 characters) before accepting. Do not write your number or address in it.</li>
-      <li>The driver who accepted your order sees its items and their photos, the address, the coordinates and the delivery note, only during the assignment.</li>
-      <li>After the assignment ends, the driver's history keeps the order summary, the fee, the date, and the final status — without the address or coordinates.</li>
+      <li>Nearby drivers see a summary of your order (up to 120 characters) before accepting. Do not write your number or address in it. If you attach a voice message, they see only its length in seconds, and cannot hear it. They do not see the shop you named.</li>
+      <li>The driver who accepted your order sees its items with their quantities and photos and the shop you named, hears your voice message, and sees the address, the coordinates and the delivery note, only during the assignment.</li>
+      <li>After the assignment ends — including when the driver returns the order after accepting it — the driver's history keeps the order summary, the fee, the date, and the final status — without the address or coordinates, the items, or the voice message. A driver who returned the order can still read your conversation, without writing, until another driver accepts the order or 7 days pass, whichever comes first.</li>
       <li>On the driver-search screen, the customer sees an approximate range for the number of available drivers and for the distance to the nearest one (in 500-metre steps), not their location.</li>
       <li>The customer sees the driver's badge. Once the driver has reached a minimum number of ratings, the customer also sees a rounded average rating and an approximate number of deliveries.</li>
       <li>The driver sees only the customer's badge.</li>
@@ -200,6 +200,7 @@
     </ul>
     <h3>Anyone else</h3>
     <p>The service providers in the next section. We do not sell your data or give it to anyone for marketing.</p>
+    <p>The offer and announcement cards on the customer app's home screen are written by the Dezni team. Some open a page outside the app in your phone's browser; that page is subject to its owner's policy, not this one. We do not record your taps on the cards.</p>
   </section>
 
   <section id="providers">
@@ -214,8 +215,8 @@
         <tbody>
           <tr>
             <td data-label="Service">Supabase</td>
-            <td data-label="What it does">Sign-in, the database, and photo storage.</td>
-            <td data-label="What it receives">The account, order, and photo data listed in section 3.</td>
+            <td data-label="What it does">Sign-in, the database, and storage of photos and voice messages.</td>
+            <td data-label="What it receives">The account, order, photo, and voice-message data listed in section 3.</td>
           </tr>
           <tr>
             <td data-label="Service">Render</td>
@@ -278,12 +279,12 @@
           <tr><td data-label="Data">The delivery address in an order (coordinates, description, and note)</td><td data-label="Retention">Erased 90 days after the order ends, or at account deletion if that comes first.</td></tr>
           <tr><td data-label="Data">The address kept on the customer's phone</td><td data-label="Retention">Until sign-out or an account deletion request.</td></tr>
           <tr><td data-label="Data">Chat messages</td><td data-label="Retention">180 days from sending. They stay visible to both sides for 7 days after the order ends.</td></tr>
-          <tr><td data-label="Data">Chat photos and item photos</td><td data-label="Retention">60 days. A photo that was never sent or attached to an order: 24 hours.</td></tr>
-          <tr><td data-label="Data">If a problem is opened on the order</td><td data-label="Retention">The chat and its photos, and the problem's texts and evidence, are kept until the problem is final, then 180 days, then erased.</td></tr>
+          <tr><td data-label="Data">Chat photos and item photos, and the voice message</td><td data-label="Retention">60 days. A photo or voice message that was never sent or attached to an order: 24 hours. When account deletion is carried out, voice messages are deleted at once, except those on an order with a problem (next row).</td></tr>
+          <tr><td data-label="Data">If a problem is opened on the order</td><td data-label="Retention">The chat and its photos, the item photos, the voice message, and the problem's texts and evidence, are kept until the problem is final, then 180 days, then erased.</td></tr>
           <tr><td data-label="Data">The in-app notification inbox</td><td data-label="Retention">90 days. The delivery-attempt log: 7 days.</td></tr>
           <tr><td data-label="Data">Driver documents</td><td data-label="Retention">Rejected or replaced: 90 days. Approved: while the account exists. When the account is deleted: deleted from storage within 30 days after the account deletion is carried out (that is, after the 7-day period and once any reason for postponement is gone), unless a legal hold applies to a specific document.</td></tr>
           <tr><td data-label="Data">Proof-of-delivery photos</td><td data-label="Retention">With the order record while the account of the driver who took them exists, with no set deletion period; deleting the customer's account does not delete them. When the driver's account is deleted, they are deleted once 48 hours have passed since the order was completed, or 180 days after a problem is closed if one was opened.</td></tr>
-          <tr><td data-label="Data">Order text and items</td><td data-label="Retention">While the customer's account exists. Emptied at account deletion.</td></tr>
+          <tr><td data-label="Data">Order text and items, and the shop you named</td><td data-label="Retention">While the customer's account exists. Emptied at account deletion; the items' quantities and units remain, without their names.</td></tr>
           <tr><td data-label="Data">Orders with their statuses and amounts, the financial record and payments, and ratings</td><td data-label="Retention">We have not set a deletion period for these. We keep them while the account exists, and after it is deleted without your display name, phone number, or sign-in data — the payer's name stays in payments if one was written — as far as needed for accounting, review, and legal obligations.</td></tr>
           <tr><td data-label="Data">Technical logs and backups at hosting providers</td><td data-label="Retention">According to each provider's own lifecycle. We do not promise what we do not control.</td></tr>
         </tbody>
@@ -302,9 +303,9 @@
     <h2>10. How data is protected</h2>
     <ul>
       <li>Connections between the apps and our servers are encrypted (HTTPS). The apps do not allow unencrypted connections.</li>
-      <li>The apps do not reach the database directly. Every read or write of your data goes through the Dezni server, which checks the signature of your sign-in token and your role — except signing in itself, and opening photos through temporary links that the server issues.</li>
+      <li>The apps do not reach the database directly. Every read or write of your data goes through the Dezni server, which checks the signature of your sign-in token and your role — except signing in itself, and opening photos and voice messages through temporary links that the server issues.</li>
       <li>The database denies access by default (row-level security, RLS).</li>
-      <li>Photos and documents are in private storage that the public cannot reach. They open through short-lived temporary links for those entitled.</li>
+      <li>Photos, documents, and voice messages are in private storage that the public cannot reach. They open through short-lived temporary links for those entitled.</li>
       <li>We remove metadata from photos, including GPS coordinates.</li>
       <li>Your sign-in session is kept in your phone's secure storage.</li>
     </ul>
@@ -315,6 +316,7 @@
     <h2>11. Your choices</h2>
     <ul>
       <li><strong>Location:</strong> decline the permission or withdraw it in your phone's settings. Drivers: turn “available” off.</li>
+      <li><strong>Microphone:</strong> decline the permission or withdraw it in your phone's settings, and write the items instead of a voice message. Before sending the order you can delete the message with <span class="ui"><bdi lang="ar">«احذف»</bdi> (Delete)</span>, so it is not attached; what was already uploaded is deleted after 24 hours.</li>
       <li><strong>Notifications:</strong> block them in your phone's settings. All your notifications stay in the “Notifications” inbox inside the app. (Drivers: without notifications, tracking does not start.)</li>
       <li><strong>Name:</strong> edit your display name in <bdi lang="ar">«حسابي»</bdi> (My account).</li>
       <li><strong>Sessions:</strong> sign out of this device, or choose <span class="ui"><bdi lang="ar">«الخروج من كلّ الأجهزة»</bdi> (Sign out of all devices)</span>.</li>
@@ -338,7 +340,7 @@
     <h2>13. Where data is processed</h2>
     <p>Your data is processed outside Iraq:</p>
     <ul>
-      <li>The database, sign-in, and photo storage: at Supabase, in the Mumbai region (India).</li>
+      <li>The database, sign-in, and storage of photos and voice messages: at Supabase, in the Mumbai region (India).</li>
       <li>The Dezni server: at Render, in the Frankfurt region (Germany).</li>
     </ul>
     <p>The other service providers in section 6 process data on their own servers.</p>
